@@ -135,6 +135,7 @@ PC につながず、電源を入れるだけで動かしたい場合は、`cloc
 | `Wi-Fi failed`、`NTP failed` | project1 の「[表示がおかしいとき](../project1/README.md#表示がおかしいとき)」と同じ |
 | 温度と湿度が `--` のまま | DHT11 の 3 本の配線。特に、DATA が 21 番ピン（GP16）、VCC が 36 番ピン（3V3(OUT)）の列に差さっているか。DHT11 側で、ワイヤーを 3 番（NC）ではなく 1、2、4 番のピンにかぶせているか |
 | `ImportError: can't import name InvalidPulseCount` または `ImportError: no module named 'dht'` | [DHT11 のライブラリ](#dht11-のライブラリを保存する)を Pico W に保存したか。保存していないと、使い方の違う組み込みの `dht` が読み込まれるか、`dht` が見つからない |
+| バックライトは光るが文字が見えない、または四角いブロックが並ぶ | 液晶の裏の青いつまみ（コントラスト）を、小さなドライバーで回す |
 | 何も表示されない、ほかの `ImportError` が出る | 部品の README の「[表示されないとき](../README.md#表示されないとき)」 |
 
 ## 仕組み
