@@ -155,6 +155,7 @@ PC につながず、電源を入れるだけで動かしたい場合は、`cloc
 | `AttributeError` で `JMA_OFFICE` が出る | Pico W の `config.py` に、`JMA_OFFICE` と `JMA_AREA` を書き足す（[使い方](#初回だけwi-fi-と天気予報の地域の設定を-pico-w-に保存する)） |
 | `Wi-Fi failed`、`NTP failed` | LCD1602 の project1 の「[表示がおかしいとき](../../lcd1602/project1/README.md#表示がおかしいとき)」と同じ |
 | 温度と湿度が `--` のまま、`dht` の `ImportError` が出る | LCD1602 の project2 の「[表示がおかしいとき](../../lcd1602/project2/README.md#表示がおかしいとき)」と同じ |
+| バックライトは光るが文字が見えない、または四角いブロックが並ぶ | 液晶の裏の青いつまみ（コントラスト）を、小さなドライバーで回す |
 | 何も表示されない、ほかの `ImportError` が出る | 部品の README の「[表示されないとき](../README.md#表示されないとき)」 |
 
 ## 仕組み
